@@ -142,13 +142,13 @@
 }
 
 .page__content .academic-service {
-  font-size: 16px;
-  line-height: 1.55;
+  font-size: inherit;
+  line-height: inherit;
 }
 
 .page__content .academic-service h3 {
   margin: 22px 0 10px;
-  font-size: 18px;
+  font-size: 1em;
   line-height: 1.4;
 }
 
@@ -168,7 +168,7 @@
 .academic-service .service-description {
   margin-top: 3px;
   color: #626970;
-  font-size: 15px;
+  font-size: inherit;
   line-height: 1.5;
 }
 

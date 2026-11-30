@@ -27,7 +27,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     <div class="publication-body">
       <h3>Manuscript under review</h3>
       <p class="publication-authors">First author</p>
-      <p class="publication-venue">HRI · 2027</p>
+      <p class="publication-venue">HRI 2027 | Full Paper</p>
     </div>
   </article>
   <article class="publication-item">
@@ -37,7 +37,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">Communicating Object Relations through Robot Gestures</a></h3>
       <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
-      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2026</p>
+      <p class="publication-venue">HRI 2026 | Full Paper</p>
       <p class="publication-note"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a> · 23.2% acceptance rate (129/557)</p>
       <div class="publication-links">
         <a href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">DOI</a>
@@ -52,7 +52,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     <div class="publication-body">
       <h3><a class="publication-title" href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a></h3>
       <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
-      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2025</p>
+      <p class="publication-venue">HRI 2025 | Full Paper</p>
       <p class="publication-note">CORE A* · 25% acceptance rate (100/400)</p>
       <div class="publication-links">
         <a href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">DOI</a>
@@ -67,7 +67,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</a></h3>
       <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
-      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2024</p>
+      <p class="publication-venue">HRI 2024 | Full Paper</p>
       <p class="publication-note">CORE A* · 24.7% acceptance rate (87/352)</p>
       <div class="publication-links">
         <a href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">DOI</a>
@@ -81,38 +81,46 @@ I welcome opportunities for research collaboration on these topics and in relate
 # Academic Service
 <div class="academic-service">
   <h3>Program committee</h3>
-  <ul class="service-reviewing">
-    <li><span class="service-name">ACM IUI</span> <span class="service-role-detail">(Senior Program Committee Member)</span> <span class="service-years">| 2027</span></li>
-  </ul>
+  <div class="service-timeline">
+    <div class="service-timeline-row">
+      <span class="service-year">2027</span>
+      <div><span class="service-name">IUI</span> <span class="service-role-detail">(Senior Program Committee Member)</span></div>
+    </div>
+  </div>
 
   <h3>Organizing</h3>
-  <ul class="service-reviewing">
-    <li>
-        <span class="service-name">HRI</span> <span class="service-role-detail">(Workshop Organizer)</span> <span class="service-years">| 2026</span>
+  <div class="service-timeline">
+    <div class="service-timeline-row">
+      <span class="service-year">2026</span>
+      <div>
+        <span class="service-name">HRI</span> <span class="service-role-detail">(Workshop Organizer)</span>
         <div class="service-description"><a href="https://sites.google.com/view/magics-hri/home">Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users</a></div>
-    </li>
-    <li>
-        <span class="service-name">ICIRA</span> <span class="service-role-detail">(Special Session Organizer)</span> <span class="service-years">| 2026</span>
+      </div>
+    </div>
+    <div class="service-timeline-row">
+      <span class="service-year">2026</span>
+      <div>
+        <span class="service-name">ICIRA</span> <span class="service-role-detail">(Special Session Organizer)</span>
         <div class="service-description">MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence</div>
-    </li>
-  </ul>
-
+      </div>
+    </div>
+  </div>
   <h3>Reviewing</h3>
   <ul class="service-reviewing">
-    <li><span class="service-name">ACM THRI</span> <span class="service-role-detail">· <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
-    <li><span class="service-name">IEEE RA-L</span></li>
-    <li><span class="service-name">ACM IMWUT</span></li>
+    <li><span class="service-name">THRI</span> <span class="service-role-detail">· <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
+    <li><span class="service-name">RA-L</span></li>
+    <li><span class="service-name">IMWUT</span></li>
   </ul>
   <ul class="service-reviewing">
-    <li><span class="service-name">ACM/IEEE HRI</span> <span class="service-years">| 2027, 2026, 2025</span></li>
-    <li><span class="service-name">ACM CHI</span> <span class="service-years">| 2027, 2023</span></li>
-    <li><span class="service-name">ACM DIS</span> <span class="service-years">| 2026, 2025</span></li>
-    <li><span class="service-name">ACM IDC</span> <span class="service-years">| 2026, 2025</span></li>
-    <li><span class="service-name">ACM ISS</span> <span class="service-years">| 2026</span></li>
+    <li><span class="service-name">HRI</span> <span class="service-years">| 2027, 2026, 2025</span></li>
+    <li><span class="service-name">CHI</span> <span class="service-years">| 2027, 2023</span></li>
+    <li><span class="service-name">DIS</span> <span class="service-years">| 2026, 2025</span></li>
+    <li><span class="service-name">IDC</span> <span class="service-years">| 2026, 2025</span></li>
+    <li><span class="service-name">ISS</span> <span class="service-years">| 2026</span></li>
     <li><span class="service-name">INTERACT</span> <span class="service-years">| 2025</span></li>
-    <li><span class="service-name">IEEE WHC</span> <span class="service-years">| 2025</span></li>
-    <li><span class="service-name">ACM AutoUI</span> <span class="service-years">| 2026</span></li>
-    <li><span class="service-name">IEEE RO-MAN</span> <span class="service-years">| 2024</span></li>
+    <li><span class="service-name">WHC</span> <span class="service-years">| 2025</span></li>
+    <li><span class="service-name">AutoUI</span> <span class="service-years">| 2026</span></li>
+    <li><span class="service-name">RO-MAN</span> <span class="service-years">| 2024</span></li>
     <li><span class="service-name">HAI</span> <span class="service-years">| 2026, 2024</span></li>
   </ul>
 </div>
