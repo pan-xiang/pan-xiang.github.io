@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow in the Department of Computer Science and Engineering at [The Hong Kong University of Science and Technology (HKUST)](https://cse.hkust.edu.hk/), working with [Prof. Xiaojuan Ma](https://www.cse.ust.hk/~mxj/). I received my Ph.D. in Social Informatics from Kyoto University under the supervision of [Prof. Takayuki Kanda](https://scholar.google.com/citations?user=BL9EACgAAAAJ&hl=en), and subsequently worked as a postdoctoral researcher in the [Human-Robot Interaction Lab](https://www.robot.soc.i.kyoto-u.ac.jp/en/) at Kyoto University.
+I am a postdoctoral fellow in the [Department of Computer Science and Engineering](https://cse.hkust.edu.hk/) at The Hong Kong University of Science and Technology (HKUST), working with [Prof. Xiaojuan Ma](https://www.cse.ust.hk/~mxj/). I received my Ph.D. in Social Informatics from Kyoto University under the supervision of [Prof. Takayuki Kanda](https://scholar.google.com/citations?user=BL9EACgAAAAJ&hl=en), and subsequently worked as a postdoctoral researcher in the [Human-Robot Interaction Lab](https://www.robot.soc.i.kyoto-u.ac.jp/en/) at Kyoto University.
 
 My research lies at the intersection of **human–robot interaction (HRI), social robotics, and embodied AI**. I study how robots can establish mutual understanding with humans and engage in natural, intuitive, and socially appropriate interactions by leveraging large language models (LLMs), vision-language models (VLMs), and insights from psychology.
 
