@@ -6,7 +6,7 @@
 
 .publication-item {
   display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
+  grid-template-columns: 180px minmax(0, 1fr);
   align-items: start;
   gap: 22px;
   margin-bottom: 30px;
@@ -14,8 +14,8 @@
 
 .publication-thumbnail,
 .publication-placeholder {
-  width: 150px;
-  height: 105px;
+  width: 180px;
+  height: 125px;
   overflow: hidden;
   border-radius: 6px;
   background: #f2f6f5;
@@ -23,14 +23,14 @@
 
 .publication-thumbnail {
   display: block;
-  padding: 8px;
+  padding: 0;
 }
 
 .publication-thumbnail img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .publication-placeholder {
@@ -269,7 +269,7 @@
   .publication-thumbnail,
   .publication-placeholder {
     width: 100%;
-    max-width: 240px;
-    height: 160px;
+    max-width: 320px;
+    height: 200px;
   }
 }
