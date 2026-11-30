@@ -107,7 +107,7 @@ I welcome opportunities for research collaboration on these topics and in relate
   </div>
   <h3>Reviewing</h3>
   <ul class="service-reviewing">
-    <li><span class="service-name">THRI</span> <span class="service-role-detail"><span class="service-separator" aria-hidden="true"></span> <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
+    <li><span class="service-name">THRI</span> <span class="service-role-detail">(<a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a>)</span></li>
     <li><span class="service-name">RA-L</span></li>
     <li><span class="service-name">IMWUT</span></li>
   </ul>
