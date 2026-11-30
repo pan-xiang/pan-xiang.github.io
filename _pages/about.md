@@ -26,7 +26,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </div>
     <div class="publication-body">
       <h3>Manuscript under review</h3>
-      <p class="publication-authors">First and corresponding author</p>
+      <p class="publication-authors">First author</p>
       <p class="publication-venue">HRI · 2027</p>
     </div>
   </article>
@@ -36,7 +36,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </a>
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">Communicating Object Relations through Robot Gestures</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
       <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2026</p>
       <p class="publication-note"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a> · 23.2% acceptance rate (129/557)</p>
       <div class="publication-links">
@@ -50,12 +50,12 @@ I welcome opportunities for research collaboration on these topics and in relate
       <img src="{{ '/images/publications/HRI2025.png' | relative_url }}" alt="Robot communicating physical properties through object manipulation" width="1134" height="850" loading="lazy">
     </a>
     <div class="publication-body">
-      <h3><a class="publication-title" href="https://ieeexplore.ieee.org/document/10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
+      <h3><a class="publication-title" href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a></h3>
+      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
       <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2025</p>
       <p class="publication-note">CORE A* · 25% acceptance rate (100/400)</p>
       <div class="publication-links">
-        <a href="https://ieeexplore.ieee.org/document/10973989" target="_blank" rel="noopener">IEEE</a>
+        <a href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">DOI</a>
         <a href="{{ '/files/HRI2025.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
       </div>
     </div>
@@ -66,7 +66,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </a>
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
       <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2024</p>
       <p class="publication-note">CORE A* · 24.7% acceptance rate (87/352)</p>
       <div class="publication-links">
@@ -76,36 +76,26 @@ I welcome opportunities for research collaboration on these topics and in relate
     </div>
   </article>
 </div>
-<p class="publication-legend"><sup>*</sup> Corresponding author</p>
 
 
 # Academic Service
 <div class="academic-service">
   <h3>Program committee</h3>
-  <div class="service-timeline">
-    <div class="service-timeline-row">
-      <span class="service-year">2027</span>
-      <div><span class="service-name">ACM IUI</span> <span class="service-role-detail">(Senior Program Committee Member, Associate Chair)</span></div>
-    </div>
-  </div>
+  <ul class="service-reviewing">
+    <li><span class="service-name">ACM IUI</span> <span class="service-role-detail">(Senior Program Committee Member)</span> <span class="service-years">| 2027</span></li>
+  </ul>
 
   <h3>Organizing</h3>
-  <div class="service-timeline">
-    <div class="service-timeline-row">
-      <span class="service-year">2026</span>
-      <div>
-        <span class="service-name">HRI</span> <span class="service-role-detail">(Workshop Organizer)</span>
+  <ul class="service-reviewing">
+    <li>
+        <span class="service-name">HRI</span> <span class="service-role-detail">(Workshop Organizer)</span> <span class="service-years">| 2026</span>
         <div class="service-description"><a href="https://sites.google.com/view/magics-hri/home">Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users</a></div>
-      </div>
-    </div>
-    <div class="service-timeline-row">
-      <span class="service-year">2026</span>
-      <div>
-        <span class="service-name">ICIRA</span> <span class="service-role-detail">(Special Session Organizer)</span>
+    </li>
+    <li>
+        <span class="service-name">ICIRA</span> <span class="service-role-detail">(Special Session Organizer)</span> <span class="service-years">| 2026</span>
         <div class="service-description">MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence</div>
-      </div>
-    </div>
-  </div>
+    </li>
+  </ul>
 
   <h3>Reviewing</h3>
   <ul class="service-reviewing">
