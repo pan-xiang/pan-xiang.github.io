@@ -81,16 +81,29 @@ I welcome opportunities for research collaboration on these topics and in relate
 
 # Academic Service
 ## Program Committee
-- **Associate Chair:** IUI (2027)
+
+- **ACM IUI 2027** (Senior Program Committee Member, Associate Chair)
 
 ## Organizing
-- **Workshop Organizer:** HRI (2026) — [Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users](https://sites.google.com/view/magics-hri/home)
-- **Special Session Organizer:** ICIRA (2026) — MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence
+
+- **HRI 2026** (Workshop Organizer) | [Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users](https://sites.google.com/view/magics-hri/home)
+- **ICIRA 2026** (Special Session Organizer) | MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence
 
 ## Reviewing
-- **[ACM THRI Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers)**
-- **Journals:** ACM THRI; IEEE RA-L; ACM IMWUT
-- **Conferences:** HRI (2025–27); CHI (2023, 2027); DIS (2025–26); IDC (2025–26); ISS (2026); INTERACT (2025); WHC (2025); AutoUI (2026); RO-MAN (2024); HAI (2024, 2026)
+
+- **Journal | ACM THRI** ([Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers))
+- **Journal | IEEE RA-L**
+- **Journal | ACM IMWUT**
+- **ACM/IEEE HRI** | 2027, 2026, 2025
+- **ACM CHI** | 2027, 2023
+- **ACM DIS** | 2026, 2025
+- **ACM IDC** | 2026, 2025
+- **ACM ISS** | 2026
+- **INTERACT** | 2025
+- **IEEE WHC** | 2025
+- **ACM AutoUI** | 2026
+- **IEEE RO-MAN** | 2024
+- **HAI** | 2026, 2024
 
 
 # Selected Awards
