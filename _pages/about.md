@@ -21,33 +21,60 @@ I welcome opportunities for research collaboration on these topics and in relate
 # Selected Publications & Manuscripts
 <div class="publications">
   <article class="publication-item">
-    <p class="publication-kicker">HRI ’27</p>
-    <h3>Manuscript under review</h3>
-    <p class="publication-authors">First and corresponding author</p>
+    <div class="publication-thumbnail">
+      <img src="{{ '/images/publications/HRI2027.png' | relative_url }}" alt="Robot in a hat shop, illustrating the manuscript under review" width="394" height="344" loading="lazy">
+    </div>
+    <div class="publication-body">
+      <h3>Manuscript under review</h3>
+      <p class="publication-authors">First and corresponding author</p>
+      <p class="publication-venue">HRI · 2027</p>
+    </div>
   </article>
-
   <article class="publication-item">
-    <p class="publication-kicker">HRI ’26</p>
-    <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">Communicating Object Relations through Robot Gestures</a> <a class="publication-pdf" href="files/HRI2026.pdf" target="_blank" rel="noopener">[PDF]</a></h3>
-    <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
-    <p class="publication-note">Note:
-      <a href="https://portal.core.edu.au/conf-ranks/?search=HRI&by=all&source=ICORE2026" target="_blank">CORE A*</a>, 23.2% acceptance rate (129/557)</p>
+    <a class="publication-thumbnail" href="{{ '/files/HRI2026.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Read Communicating Object Relations through Robot Gestures (PDF)">
+      <img src="{{ '/images/publications/HRI2026.png' | relative_url }}" alt="Robot demonstrating object relations through gestures" width="814" height="872" loading="lazy">
+    </a>
+    <div class="publication-body">
+      <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">Communicating Object Relations through Robot Gestures</a></h3>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2026</p>
+      <p class="publication-note"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a> · 23.2% acceptance rate (129/557)</p>
+      <div class="publication-links">
+        <a href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">DOI</a>
+        <a href="{{ '/files/HRI2026.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </div>
   </article>
-
   <article class="publication-item">
-    <p class="publication-kicker">HRI ’25</p>
-    <h3><a class="publication-title" href="https://ieeexplore.ieee.org/document/10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a> <a class="publication-pdf" href="files/HRI2025.pdf" target="_blank" rel="noopener">[PDF]</a></h3>
-    <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
-    <p class="publication-note">Note: CORE A*, 25% acceptance rate (100/400)</p>
+    <a class="publication-thumbnail" href="{{ '/files/HRI2025.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Read Communicating Physical Properties through Robot Object Manipulation (PDF)">
+      <img src="{{ '/images/publications/HRI2025.png' | relative_url }}" alt="Robot communicating physical properties through object manipulation" width="1134" height="850" loading="lazy">
+    </a>
+    <div class="publication-body">
+      <h3><a class="publication-title" href="https://ieeexplore.ieee.org/document/10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a></h3>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
+      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2025</p>
+      <p class="publication-note">CORE A* · 25% acceptance rate (100/400)</p>
+      <div class="publication-links">
+        <a href="https://ieeexplore.ieee.org/document/10973989" target="_blank" rel="noopener">IEEE</a>
+        <a href="{{ '/files/HRI2025.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </div>
   </article>
-
   <article class="publication-item">
-    <p class="publication-kicker">HRI ’24</p>
-    <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</a> <a class="publication-pdf" href="files/HRI2024.pdf" target="_blank" rel="noopener">[PDF]</a></h3>
-    <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
-    <p class="publication-note">Note: CORE A*, 24.7% acceptance rate (87/352)</p>
+    <a class="publication-thumbnail" href="{{ '/files/HRI2024.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Read What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot&#39;s Idle Hand (PDF)">
+      <img src="{{ '/images/publications/HRI2024.png' | relative_url }}" alt="Shopkeeper robot holding a handbag while gesturing with its other hand" width="670" height="646" loading="lazy">
+    </a>
+    <div class="publication-body">
+      <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</a></h3>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup>*</sup>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) · 2024</p>
+      <p class="publication-note">CORE A* · 24.7% acceptance rate (87/352)</p>
+      <div class="publication-links">
+        <a href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">DOI</a>
+        <a href="{{ '/files/HRI2024.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </div>
   </article>
-
 </div>
 <p class="publication-legend"><sup>*</sup> Corresponding author</p>
 
