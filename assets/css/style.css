@@ -141,6 +141,57 @@
   font-variant-numeric: tabular-nums;
 }
 
+.page__content .academic-service {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.page__content .academic-service h3 {
+  margin: 22px 0 10px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.page__content .academic-service h3:first-child {
+  margin-top: 0;
+}
+
+.academic-service .service-name {
+  font-weight: 600;
+}
+
+.academic-service .service-role-detail,
+.academic-service .service-years {
+  color: #626970;
+}
+
+.academic-service .service-description {
+  margin-top: 3px;
+  color: #626970;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.page__content .academic-service .service-reviewing {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.page__content .academic-service .service-reviewing li {
+  margin-bottom: 5px;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.academic-service .service-timeline {
+  margin: 0;
+}
+
+.academic-service .service-timeline-row {
+  column-gap: 18px;
+  margin-bottom: 12px;
+}
+
 .service-list {
   margin: 0.75rem 0 1.5rem;
 }

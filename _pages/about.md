@@ -80,44 +80,52 @@ I welcome opportunities for research collaboration on these topics and in relate
 
 
 # Academic Service
-### Program committee
-
-<div class="service-timeline">
-  <div class="service-timeline-row">
-    <span class="service-year">2027</span>
-    <span>ACM IUI 2027 (Senior Program Committee Member, Associate Chair)</span>
+<div class="academic-service">
+  <h3>Program committee</h3>
+  <div class="service-timeline">
+    <div class="service-timeline-row">
+      <span class="service-year">2027</span>
+      <div><span class="service-name">ACM IUI</span> <span class="service-role-detail">(Senior Program Committee Member, Associate Chair)</span></div>
+    </div>
   </div>
+
+  <h3>Organizing</h3>
+  <div class="service-timeline">
+    <div class="service-timeline-row">
+      <span class="service-year">2026</span>
+      <div>
+        <span class="service-name">HRI</span> <span class="service-role-detail">(Workshop Organizer)</span>
+        <div class="service-description"><a href="https://sites.google.com/view/magics-hri/home">Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users</a></div>
+      </div>
+    </div>
+    <div class="service-timeline-row">
+      <span class="service-year">2026</span>
+      <div>
+        <span class="service-name">ICIRA</span> <span class="service-role-detail">(Special Session Organizer)</span>
+        <div class="service-description">MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Reviewing</h3>
+  <ul class="service-reviewing">
+    <li><span class="service-name">ACM THRI</span> <span class="service-role-detail">· <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
+    <li><span class="service-name">IEEE RA-L</span></li>
+    <li><span class="service-name">ACM IMWUT</span></li>
+  </ul>
+  <ul class="service-reviewing">
+    <li><span class="service-name">ACM/IEEE HRI</span> <span class="service-years">| 2027, 2026, 2025</span></li>
+    <li><span class="service-name">ACM CHI</span> <span class="service-years">| 2027, 2023</span></li>
+    <li><span class="service-name">ACM DIS</span> <span class="service-years">| 2026, 2025</span></li>
+    <li><span class="service-name">ACM IDC</span> <span class="service-years">| 2026, 2025</span></li>
+    <li><span class="service-name">ACM ISS</span> <span class="service-years">| 2026</span></li>
+    <li><span class="service-name">INTERACT</span> <span class="service-years">| 2025</span></li>
+    <li><span class="service-name">IEEE WHC</span> <span class="service-years">| 2025</span></li>
+    <li><span class="service-name">ACM AutoUI</span> <span class="service-years">| 2026</span></li>
+    <li><span class="service-name">IEEE RO-MAN</span> <span class="service-years">| 2024</span></li>
+    <li><span class="service-name">HAI</span> <span class="service-years">| 2026, 2024</span></li>
+  </ul>
 </div>
-
-### Organizing
-
-<div class="service-timeline">
-  <div class="service-timeline-row">
-    <span class="service-year">2026</span>
-    <span>HRI 2026 (Workshop Organizer) | <a href="https://sites.google.com/view/magics-hri/home">Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users</a></span>
-  </div>
-  <div class="service-timeline-row">
-    <span class="service-year">2026</span>
-    <span>ICIRA 2026 (Special Session Organizer) | MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence</span>
-  </div>
-</div>
-
-### Reviewing
-
-- **Journal \| ACM THRI** ([Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers))
-- **Journal \| IEEE RA-L**
-- **Journal \| ACM IMWUT**
-- **ACM/IEEE HRI** \| 2027, 2026, 2025
-- **ACM CHI** \| 2027, 2023
-- **ACM DIS** \| 2026, 2025
-- **ACM IDC** \| 2026, 2025
-- **ACM ISS** \| 2026
-- **INTERACT** \| 2025
-- **IEEE WHC** \| 2025
-- **ACM AutoUI** \| 2026
-- **IEEE RO-MAN** \| 2024
-- **HAI** \| 2026, 2024
-
 
 # Selected Awards
 - Excellent Postgraduate Student Award, Zhejiang University, 2020  
