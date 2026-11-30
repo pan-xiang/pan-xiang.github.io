@@ -104,19 +104,19 @@ I welcome opportunities for research collaboration on these topics and in relate
 
 ### Reviewing
 
-- **Journal | ACM THRI** ([Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers))
-- **Journal | IEEE RA-L**
-- **Journal | ACM IMWUT**
-- **ACM/IEEE HRI** | 2027, 2026, 2025
-- **ACM CHI** | 2027, 2023
-- **ACM DIS** | 2026, 2025
-- **ACM IDC** | 2026, 2025
-- **ACM ISS** | 2026
-- **INTERACT** | 2025
-- **IEEE WHC** | 2025
-- **ACM AutoUI** | 2026
-- **IEEE RO-MAN** | 2024
-- **HAI** | 2026, 2024
+- **Journal \| ACM THRI** ([Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers))
+- **Journal \| IEEE RA-L**
+- **Journal \| ACM IMWUT**
+- **ACM/IEEE HRI** \| 2027, 2026, 2025
+- **ACM CHI** \| 2027, 2023
+- **ACM DIS** \| 2026, 2025
+- **ACM IDC** \| 2026, 2025
+- **ACM ISS** \| 2026
+- **INTERACT** \| 2025
+- **IEEE WHC** \| 2025
+- **ACM AutoUI** \| 2026
+- **IEEE RO-MAN** \| 2024
+- **HAI** \| 2026, 2024
 
 
 # Selected Awards

@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Xiang Pan"
+title                    : "Xiang PAN | 潘 翔"
 title_separator          : "-"
 name                     : # &name "Xiang Pan"
 description              : # &description "personal description"
@@ -24,7 +24,7 @@ author:
   avatar           : "xiang.jpg"
   name             : "Xiang Pan"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoctoral fellow, HKUST"
+  bio              : "Postdoctoral Fellow, HKUST"
   location         :
   employer         : 
   uri              : 
