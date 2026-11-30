@@ -36,7 +36,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </a>
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">Communicating Object Relations through Robot Gestures</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Takayuki Kanda</p>
       <p class="publication-venue">HRI 2026 | Full Paper</p>
       <p class="publication-note"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a> · 23.2% acceptance rate (129/557)</p>
       <div class="publication-links">
@@ -51,7 +51,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </a>
     <div class="publication-body">
       <h3><a class="publication-title" href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">Communicating Physical Properties through Robot Object Manipulation</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
       <p class="publication-venue">HRI 2025 | Full Paper</p>
       <p class="publication-note">CORE A* · 25% acceptance rate (100/400)</p>
       <div class="publication-links">
@@ -66,7 +66,7 @@ I welcome opportunities for research collaboration on these topics and in relate
     </a>
     <div class="publication-body">
       <h3><a class="publication-title" href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</a></h3>
-      <p class="publication-authors"><strong>Xiang Pan</strong>, Malcolm Doering, Takayuki Kanda</p>
+      <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Takayuki Kanda</p>
       <p class="publication-venue">HRI 2024 | Full Paper</p>
       <p class="publication-note">CORE A* · 24.7% acceptance rate (87/352)</p>
       <div class="publication-links">
@@ -107,7 +107,7 @@ I welcome opportunities for research collaboration on these topics and in relate
   </div>
   <h3>Reviewing</h3>
   <ul class="service-reviewing">
-    <li><span class="service-name">THRI</span> <span class="service-role-detail">· <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
+    <li><span class="service-name">THRI</span> <span class="service-role-detail"><span class="service-separator" aria-hidden="true"></span> <a href="https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers">Distinguished Reviewer Board</a></span></li>
     <li><span class="service-name">RA-L</span></li>
     <li><span class="service-name">IMWUT</span></li>
   </ul>

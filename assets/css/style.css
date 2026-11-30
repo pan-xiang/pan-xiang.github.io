@@ -6,7 +6,7 @@
 
 .publication-item {
   display: grid;
-  grid-template-columns: 180px minmax(0, 1fr);
+  grid-template-columns: 150px minmax(0, 1fr);
   align-items: start;
   gap: 22px;
   margin-bottom: 30px;
@@ -14,8 +14,8 @@
 
 .publication-thumbnail,
 .publication-placeholder {
-  width: 180px;
-  height: 125px;
+  width: 150px;
+  height: 105px;
   overflow: hidden;
   border-radius: 6px;
   background: #f2f6f5;
@@ -65,6 +65,16 @@
 
 .publication-item .publication-title:hover {
   text-decoration: underline;
+}
+
+.publication-author-mark {
+  margin-left: 1px;
+  font-weight: 700;
+}
+
+.author__wechat-id {
+  overflow-wrap: anywhere;
+  user-select: text;
 }
 
 .publication-item .publication-authors,
@@ -160,6 +170,16 @@
   font-weight: 600;
 }
 
+.service-separator {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 4px;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+
 .academic-service .service-role-detail,
 .academic-service .service-years {
   color: #626970;
@@ -249,7 +269,7 @@
   .publication-thumbnail,
   .publication-placeholder {
     width: 100%;
-    max-width: 320px;
-    height: 200px;
+    max-width: 240px;
+    height: 160px;
   }
 }
