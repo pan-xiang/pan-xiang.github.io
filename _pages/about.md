@@ -80,16 +80,29 @@ I welcome opportunities for research collaboration on these topics and in relate
 
 
 # Academic Service
-## Program Committee
+### Program committee
 
-- **ACM IUI 2027** (Senior Program Committee Member, Associate Chair)
+<div class="service-timeline">
+  <div class="service-timeline-row">
+    <span class="service-year">2027</span>
+    <span>ACM IUI 2027 (Senior Program Committee Member, Associate Chair)</span>
+  </div>
+</div>
 
-## Organizing
+### Organizing
 
-- **HRI 2026** (Workshop Organizer) | [Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users](https://sites.google.com/view/magics-hri/home)
-- **ICIRA 2026** (Special Session Organizer) | MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence
+<div class="service-timeline">
+  <div class="service-timeline-row">
+    <span class="service-year">2026</span>
+    <span>HRI 2026 (Workshop Organizer) | <a href="https://sites.google.com/view/magics-hri/home">Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users</a></span>
+  </div>
+  <div class="service-timeline-row">
+    <span class="service-year">2026</span>
+    <span>ICIRA 2026 (Special Session Organizer) | MUSE: Multimodal Human Motion Understanding for Embodied and Interactive Intelligence</span>
+  </div>
+</div>
 
-## Reviewing
+### Reviewing
 
 - **Journal | ACM THRI** ([Distinguished Reviewer Board](https://dl.acm.org/journal/thri/editorial-board#distinguished-reviewers))
 - **Journal | IEEE RA-L**

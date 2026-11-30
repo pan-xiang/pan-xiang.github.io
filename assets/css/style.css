@@ -123,6 +123,24 @@
   font-size: 15px;
 }
 
+.service-timeline {
+  margin: 0.5rem 0 1rem;
+}
+
+.service-timeline-row {
+  display: grid;
+  grid-template-columns: 4ch minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 22px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.service-year {
+  color: #526579;
+  font-variant-numeric: tabular-nums;
+}
+
 .service-list {
   margin: 0.75rem 0 1.5rem;
 }
