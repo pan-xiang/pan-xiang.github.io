@@ -77,6 +77,12 @@
   user-select: text;
 }
 
+.author__email {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  user-select: text;
+}
+
 .publication-item .publication-authors,
 .publication-item .publication-venue,
 .publication-item .publication-note {
