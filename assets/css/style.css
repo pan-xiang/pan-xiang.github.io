@@ -117,7 +117,7 @@
   border: 1px solid #d5e2ed;
   border-radius: 4px;
   background: #fff;
-  color: #176b9c;
+  color: #000;
   font-size: 14px;
   font-weight: 600;
   line-height: 1.4;
@@ -126,6 +126,12 @@
 
 .publication-links a:hover {
   background: #f0f6fb;
+}
+
+.publication-links a::after {
+  content: "\2197";
+  margin-left: 4px;
+  color: #000;
 }
 
 .publication-item a:focus-visible {
