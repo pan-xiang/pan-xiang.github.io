@@ -74,18 +74,25 @@
   user-select: text;
 }
 
+.publication-badge {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #e8f3f0;
+  color: #087c83;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .publication-item .publication-authors,
-.publication-item .publication-venue,
 .publication-item .publication-note {
   margin: 0 0 10px;
   color: #222;
   font-family: inherit;
   font-size: 16px;
   line-height: 1.5;
-}
-
-.publication-item .publication-venue {
-  color: #526579;
 }
 
 .publication-item .publication-note {
@@ -100,23 +107,25 @@
 .publication-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
+  gap: 6px;
+  margin-top: 8px;
 }
 
 .publication-links a {
   display: inline-block;
-  padding: 6px 12px;
-  border: 1px solid #e0e7e5;
-  border-radius: 6px;
-  background: #f2f6f5;
-  color: #005c63;
+  padding: 2px 8px;
+  border: 1px solid #d5e2ed;
+  border-radius: 4px;
+  background: #fff;
+  color: #176b9c;
   font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
   text-decoration: none;
 }
 
 .publication-links a:hover {
-  background: #e5eeeb;
+  background: #f0f6fb;
 }
 
 .publication-item a:focus-visible {

@@ -26,20 +26,21 @@ I welcome opportunities for research collaboration on these topics and in relate
       <img src="{{ '/images/publications/HRI2027.png' | relative_url }}" alt="Robot in a hat shop, illustrating the manuscript under review" width="394" height="344" loading="lazy">
     </div>
     <div class="publication-body">
+      <span class="publication-badge">HRI 2027</span>
       <h3>When the Robot’s View Is Not Enough: Perspective Taking for Understanding Object References</h3>
       <p class="publication-authors">First and corresponding author</p>
-      <p class="publication-venue">HRI 2027 · Full Paper</p>
-    </div>
+      </div>
   </article>
   <article class="publication-item">
     <div class="publication-thumbnail">
       <img src="{{ '/images/publications/HRI2026.png' | relative_url }}" alt="Robot demonstrating object relations through gestures" width="814" height="872" loading="lazy">
     </div>
     <div class="publication-body">
+      <span class="publication-badge">HRI 2026</span>
       <h3>Communicating Object Relations through Robot Gestures</h3>
       <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Takayuki Kanda</p>
-      <p class="publication-venue">HRI 2026 · Full Paper · <span class="publication-rank"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a></span></p>
-      <p class="publication-note">23.2% acceptance rate (129/557)</p>
+      <p class="publication-note"><span class="publication-rank"><a href="https://portal.core.edu.au/conf-ranks/?search=HRI&amp;by=all&amp;source=ICORE2026" target="_blank" rel="noopener">CORE A*</a></span> | 23.2% acceptance rate (129/557)</p>
+      
       <div class="publication-links">
         <a href="https://dl.acm.org/doi/10.1145/3757279.3785554" target="_blank" rel="noopener">DOI</a>
         <a href="{{ '/files/HRI2026.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
@@ -51,10 +52,11 @@ I welcome opportunities for research collaboration on these topics and in relate
       <img src="{{ '/images/publications/HRI2025.png' | relative_url }}" alt="Robot communicating physical properties through object manipulation" width="1134" height="850" loading="lazy">
     </div>
     <div class="publication-body">
+      <span class="publication-badge">HRI 2025</span>
       <h3>Communicating Physical Properties through Robot Object Manipulation</h3>
       <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Stela H. Seo, Takayuki Kanda</p>
-      <p class="publication-venue">HRI 2025 · Full Paper · <span class="publication-rank">CORE A*</span></p>
-      <p class="publication-note">25% acceptance rate (100/400)</p>
+      <p class="publication-note"><span class="publication-rank">CORE A*</span> | 25% acceptance rate (100/400)</p>
+      
       <div class="publication-links">
         <a href="https://doi.org/10.1109/HRI61500.2025.10973989" target="_blank" rel="noopener">DOI</a>
         <a href="{{ '/files/HRI2025.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
@@ -66,10 +68,11 @@ I welcome opportunities for research collaboration on these topics and in relate
       <img src="{{ '/images/publications/HRI2024.png' | relative_url }}" alt="Shopkeeper robot holding a handbag while gesturing with its other hand" width="670" height="646" loading="lazy">
     </div>
     <div class="publication-body">
+      <span class="publication-badge">HRI 2024</span>
       <h3>What Is Your Other Hand Doing, Robot? A Model of Behavior for Shopkeeper Robot's Idle Hand</h3>
       <p class="publication-authors"><strong>Xiang Pan</strong><sup class="publication-author-mark">*</sup>, Malcolm Doering, Takayuki Kanda</p>
-      <p class="publication-venue">HRI 2024 · Full Paper · <span class="publication-rank">CORE A*</span></p>
-      <p class="publication-note">24.7% acceptance rate (87/352)</p>
+      <p class="publication-note"><span class="publication-rank">CORE A*</span> | 24.7% acceptance rate (87/352)</p>
+      
       <div class="publication-links">
         <a href="https://dl.acm.org/doi/10.1145/3610977.3634986" target="_blank" rel="noopener">DOI</a>
         <a href="{{ '/files/HRI2024.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
