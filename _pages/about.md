@@ -26,7 +26,7 @@ I welcome opportunities for research collaboration on these topics and in relate
       <img src="{{ '/images/publications/HRI2027.png' | relative_url }}" alt="Robot in a hat shop, illustrating the manuscript under review" width="394" height="344" loading="lazy">
     </div>
     <div class="publication-body">
-      <span class="publication-badge">HRI 2027</span>
+      <span class="publication-badge">Submitted to HRI 2027</span>
       <h3>When the Robot’s View Is Not Enough: Perspective Taking for Understanding Object References</h3>
       <p class="publication-authors">First and corresponding author</p>
       </div>
